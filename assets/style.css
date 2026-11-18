@@ -89,3 +89,17 @@ figure.shot.narrow { max-width: 380px; }
 figure.kit img[src^="ui/"] { height: auto; object-fit: contain; }
 .callout { border: 2px solid var(--green); background: #eef6f0; border-radius: 10px; padding: .4rem 1.2rem; margin: 0 0 1.5rem; }
 .callout ul { margin: .2rem 0; }
+
+/* writing workshop */
+.sample { border: 1px solid var(--border); border-left: 5px solid var(--accent); background: #fffdf7; padding: .6rem 1.2rem; margin: .8rem 0 1.2rem; font-family: Georgia, "Times New Roman", serif; }
+.sample p { margin: .6rem 0; }
+.video-wrap { position: relative; aspect-ratio: 16 / 9; max-width: 640px; margin: .6rem 0 1rem; }
+.video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 6px; }
+figure.diagram { margin: .8rem 0 1.4rem; }
+figure.diagram svg { display: block; max-width: 100%; height: auto; }
+figure.diagram figcaption { font-size: .92rem; color: var(--muted); margin-top: .3rem; }
+ol.sentences li { margin: .5rem 0; }
+.ctx { color: var(--muted); font-size: .92rem; }
+.before, .after { margin: .3rem 0; padding: .4rem .8rem; border-radius: 6px; }
+.before { background: #fdf3f2; }
+.after { background: #eef6f0; }
